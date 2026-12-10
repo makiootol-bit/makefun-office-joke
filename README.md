@@ -1,5 +1,9 @@
 # One-Line Office Joke: Make the Judge Laugh — entri make.fun
 
+[![make.fun · u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8](https://make.fun/badge/u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8.svg)](https://make.fun/bounty/u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8?utm_source=github&utm_medium=readme&utm_campaign=u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8)
+[![rank](https://make.fun/badge/u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8/makiootol-bit/makefun-office-joke/rank.svg)](https://make.fun/bounty/u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8)
+[![reward](https://make.fun/badge/u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8/makiootol-bit/makefun-office-joke/reward.svg)](https://make.fun/bounty/u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8?utm_source=github&utm_medium=readme&utm_campaign=u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8)
+
 Entri untuk bounty make.fun **"One-Line Office Joke: Make the Judge Laugh"**
 (https://make.fun/bounty/u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8).
 
